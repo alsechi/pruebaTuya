@@ -14,7 +14,7 @@ Característica: Login y validación de productos en SwagLabs
     Y hace clic en el botón de login
     Entonces debería ver el catálogo de productos
 
-  @CP-002 @validacion-producto
+  @CP-003 @validacion-producto
   Escenario: Validar precio y descripción del producto Sauce Labs Backpack
     Cuando el usuario ingresa el usuario "standard_user" y la contraseña "secret_sauce"
     Y hace clic en el botón de login
